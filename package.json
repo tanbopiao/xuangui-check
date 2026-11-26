@@ -1,0 +1,31 @@
+{
+  "name": "xuangui-check",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness plugin: call the Xuangui public demo API — nine-class text classification, entity-relation extraction, and demo-member credit lookup. Read-only, stateless, zero credentials.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "xuangui",
+    "truth-ops"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "*"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "typescript": "^5.6.0"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  }
+}
