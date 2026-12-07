@@ -149,3 +149,10 @@ The demo endpoints are not production-grade; full capability access requires a t
 ## License
 
 MIT
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
+<!-- PORTAL:END -->
